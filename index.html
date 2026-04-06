@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMCCI - Hospital de Especialidades Durango</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .hero-gradient { background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center; }
+        .glass { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Navegación -->
+    <nav class="fixed w-full z-50 glass border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center gap-2">
+                    <div class="bg-blue-600 p-2 rounded-lg text-white">
+                        <i class="fas fa-hospital-user text-2xl"></i>
+                    </div>
+                    <div>
+                        <span class="text-2xl font-bold text-blue-900 tracking-tight">AMCCI</span>
+                        <p class="text-[10px] uppercase tracking-widest text-slate-500 font-semibold leading-none">Hospital de Especialidades</p>
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium text-slate-600">
+                    <a href="#inicio" class="hover:text-blue-600 transition">Inicio</a>
+                    <a href="#nosotros" class="hover:text-blue-600 transition">Nosotros</a>
+                    <a href="#directorio" class="hover:text-blue-600 transition">Directorio</a>
+                    <a href="#servicios" class="hover:text-blue-600 transition">Servicios</a>
+                    <a href="#contacto" class="bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition shadow-lg shadow-blue-200">Contacto</a>
+                </div>
+                <button class="md:hidden text-slate-600" onclick="toggleMenu()">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Menú Móvil -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 py-4 space-y-4">
+            <a href="#inicio" class="block text-slate-600" onclick="toggleMenu()">Inicio</a>
+            <a href="#nosotros" class="block text-slate-600" onclick="toggleMenu()">Nosotros</a>
+            <a href="#directorio" class="block text-slate-600" onclick="toggleMenu()">Directorio</a>
+            <a href="#servicios" class="block text-slate-600" onclick="toggleMenu()">Servicios</a>
+            <a href="#contacto" class="block font-bold text-blue-600" onclick="toggleMenu()">Contacto</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-gradient h-screen flex items-center justify-center text-center text-white px-4">
+        <div class="max-w-3xl">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">Excelencia Médica y Calidez Humana en Durango</h1>
+            <p class="text-lg md:text-xl mb-10 text-slate-200">Más de 30 especialistas comprometidos con tu salud en la torre médica más emblemática del centro de la ciudad.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#directorio" class="bg-blue-600 px-8 py-4 rounded-xl font-bold hover:bg-blue-700 transition text-lg">Ver Directorio Médico</a>
+                <a href="tel:6188272727" class="bg-white/10 backdrop-blur-md border border-white/30 px-8 py-4 rounded-xl font-bold hover:bg-white/20 transition text-lg"><i class="fas fa-phone mr-2"></i> Llama ahora</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Nosotros -->
+    <section id="nosotros" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <span class="text-blue-600 font-bold tracking-widest uppercase text-sm">¿Quiénes Somos?</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mt-2 mb-6">Un legado de salud en el corazón de Durango</h2>
+                    <p class="text-slate-600 text-lg mb-8 leading-relaxed">AMCCI es una asociación de médicos especialistas unidos por el compromiso de brindar atención clínica y quirúrgica de primer nivel. Ubicados en la zona centro, facilitamos el acceso a diagnósticos precisos y tratamientos avanzados en un ambiente profesional y seguro.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="bg-blue-100 p-3 rounded-lg h-fit text-blue-600"><i class="fas fa-bullseye text-xl"></i></div>
+                            <div>
+                                <h3 class="font-bold text-slate-900">Misión</h3>
+                                <p class="text-slate-500">Proporcionar servicios médicos integrales de alta especialidad, priorizando la ética profesional y el bienestar integral de cada paciente.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="bg-green-100 p-3 rounded-lg h-fit text-green-600"><i class="fas fa-eye text-xl"></i></div>
+                            <div>
+                                <h3 class="font-bold text-slate-900">Visión</h3>
+                                <p class="text-slate-500">Ser reconocidos como el centro médico líder en Durango por nuestra calidad asistencial, innovación tecnológica y el prestigio de nuestros especialistas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Instalaciones Médicas" class="rounded-3xl shadow-2xl">
+                    <div class="absolute -bottom-6 -left-6 bg-blue-600 text-white p-8 rounded-2xl shadow-xl hidden lg:block">
+                        <p class="text-4xl font-bold">20+</p>
+                        <p class="text-sm opacity-80 uppercase tracking-tighter">Años de experiencia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Directorio Médico -->
+    <section id="directorio" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Nuestro Directorio Médico</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">Busca al especialista que necesitas. Contamos con médicos certificados en múltiples áreas.</p>
+            </div>
+
+            <!-- Buscador -->
+            <div class="max-w-2xl mx-auto mb-12 relative">
+                <i class="fas fa-search absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                <input type="text" id="doctorSearch" placeholder="Busca por especialidad o nombre..." class="w-full pl-12 pr-4 py-4 rounded-2xl border-none shadow-md focus:ring-2 focus:ring-blue-600 transition" onkeyup="filterDoctors()">
+            </div>
+
+            <div id="doctorGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Los doctores se insertarán aquí dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="py-24 bg-blue-900 text-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Servicios Integrales</h2>
+                <p class="text-blue-200">Instalaciones equipadas para tu diagnóstico y recuperación.</p>
+            </div>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition text-center">
+                    <i class="fas fa-stethoscope text-4xl mb-6 text-blue-400"></i>
+                    <h3 class="text-xl font-bold mb-3">Consulta Externa</h3>
+                    <p class="text-sm text-blue-200">Más de 30 consultorios de diversas especialidades médicas.</p>
+                </div>
+                <div class="bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition text-center">
+                    <i class="fas fa-microscope text-4xl mb-6 text-blue-400"></i>
+                    <h3 class="text-xl font-bold mb-3">Diagnóstico</h3>
+                    <p class="text-sm text-blue-200">Estudios especializados como espirometría, ECG y laboratorio.</p>
+                </div>
+                <div class="bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition text-center">
+                    <i class="fas fa-procedures text-4xl mb-6 text-blue-400"></i>
+                    <h3 class="text-xl font-bold mb-3">Cirugía</h3>
+                    <p class="text-sm text-blue-200">Quirófanos equipados para cirugía general y plástica.</p>
+                </div>
+                <div class="bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition text-center">
+                    <i class="fas fa-capsules text-4xl mb-6 text-blue-400"></i>
+                    <h3 class="text-xl font-bold mb-3">Farmacia</h3>
+                    <p class="text-sm text-blue-200">Acceso rápido a medicamentos recetados dentro del mismo edificio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-3xl font-bold text-slate-900 mb-6">Ubicación y Contacto</h2>
+                    <p class="text-slate-600 mb-10">Estamos ubicados en una zona estratégica del centro de Durango. Visítanos o llámanos para agendar con tu especialista.</p>
+                    
+                    <div class="space-y-6 mb-10">
+                        <div class="flex gap-4 items-start">
+                            <i class="fas fa-map-marker-alt text-blue-600 mt-1"></i>
+                            <p>Calle Pereyra 404 Oriente, Zona Centro,<br>34000 Victoria de Durango, Dgo.</p>
+                        </div>
+                        <div class="flex gap-4 items-start">
+                            <i class="fas fa-phone-alt text-blue-600 mt-1"></i>
+                            <a href="tel:6188272727" class="hover:text-blue-600 transition">+52 (618) 827 2727</a>
+                        </div>
+                        <div class="flex gap-4 items-start">
+                            <i class="fas fa-clock text-blue-600 mt-1"></i>
+                            <div>
+                                <p class="font-semibold">Lunes a Viernes:</p>
+                                <p class="text-slate-500 text-sm">8:00 AM – 10:00 PM</p>
+                                <p class="font-semibold mt-2">Sábados:</p>
+                                <p class="text-slate-500 text-sm">8:00 AM – 3:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="h-64 bg-slate-200 rounded-3xl overflow-hidden relative grayscale hover:grayscale-0 transition duration-500">
+                        <!-- Simulación de Mapa -->
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <a href="https://maps.app.goo.gl/FaeRx6oDmBFq6hYZ8" target="_blank" class="bg-white px-4 py-2 rounded-lg shadow-lg font-bold text-blue-600 hover:scale-105 transition transform">Ver en Google Maps</a>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover opacity-50" alt="Mapa">
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 p-8 md:p-12 rounded-3xl border border-slate-200">
+                    <h3 class="text-2xl font-bold mb-6">Mensaje Directo</h3>
+                    <form onsubmit="event.preventDefault(); alert('Mensaje enviado correctamente. Nos pondremos en contacto pronto.');">
+                        <div class="grid sm:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Nombre</label>
+                                <input type="text" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-600 outline-none" required>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Teléfono</label>
+                                <input type="tel" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-600 outline-none" required>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <label class="block text-sm font-semibold mb-2">Asunto / Especialidad</label>
+                            <input type="text" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-600 outline-none">
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-semibold mb-2">Mensaje</label>
+                            <textarea rows="4" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-blue-600 outline-none" required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-900 text-white py-4 rounded-xl font-bold hover:bg-slate-800 transition">Enviar Solicitud</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="flex items-center justify-center gap-2 mb-6 grayscale opacity-50">
+                <i class="fas fa-hospital-user text-2xl text-white"></i>
+                <span class="text-xl font-bold text-white uppercase">AMCCI</span>
+            </div>
+            <p class="text-sm mb-6">© 2025 AMCCI Hospital de Especialidades Durango. Todos los derechos reservados.</p>
+            <div class="flex justify-center space-x-6">
+                <a href="#" class="hover:text-white transition"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/526188272727" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl hover:scale-110 transition-transform z-[60]">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        const doctors = [
+            { name: "Dr. Antonio de Jesús Fernández Alonso", specialty: "Medicina Interna / Neurología", location: "Piso 3, Cons. 301" },
+            { name: "Dra. Brisa Villa Botello", specialty: "Medicina Interna", location: "Piso 2, Cons. 215" },
+            { name: "Dr. Enrique Ortiz Jiménez", specialty: "Medicina Interna / Reumatología", location: "Cons. 414" },
+            { name: "Dr. José Carlos Cháidez Reyes", specialty: "Rehabilitación y Ortopedia", location: "Cons. 510" },
+            { name: "Dr. Manuel Guajardo Jáquez", specialty: "Diabetes y Nutrición", location: "Cons. 606" },
+            { name: "Dr. Guerrero Atuna", specialty: "Oncología Médica", location: "Planta Baja" },
+            { name: "Dr. Jesús Arturo Martínez Álvarez", specialty: "Cirugía Plástica", location: "Piso 4" },
+            { name: "Dr. Juan Carlos Núñez Fragoso", specialty: "Cirugía General", location: "Piso 2" }
+        ];
+
+        function renderDoctors(list) {
+            const grid = document.getElementById('doctorGrid');
+            grid.innerHTML = list.map(doc => `
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition duration-300">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center font-bold">
+                            ${doc.name.split(' ')[1][0]}${doc.name.split(' ')[2] ? doc.name.split(' ')[2][0] : ''}
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900">${doc.name}</h4>
+                            <p class="text-blue-600 text-sm font-medium">${doc.specialty}</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between mt-4 pt-4 border-t border-slate-50">
+                        <span class="text-xs text-slate-400"><i class="fas fa-door-open mr-1"></i> ${doc.location}</span>
+                        <a href="#contacto" class="text-xs font-bold text-slate-600 hover:text-blue-600 uppercase tracking-tighter">Agendar <i class="fas fa-chevron-right ml-1"></i></a>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function filterDoctors() {
+            const query = document.getElementById('doctorSearch').value.toLowerCase();
+            const filtered = doctors.filter(doc => 
+                doc.name.toLowerCase().includes(query) || 
+                doc.specialty.toLowerCase().includes(query)
+            );
+            renderDoctors(filtered);
+        }
+
+        function toggleMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Inicializar
+        window.onload = () => renderDoctors(doctors);
+    </script>
+</body>
+</html>
